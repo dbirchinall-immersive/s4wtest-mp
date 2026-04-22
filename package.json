@@ -1,0 +1,17 @@
+{
+  "name": "asset-test-relay",
+  "version": "1.0.0",
+  "description": "Dumb WebSocket relay for classroom multiplayer sessions. Teacher's Godot client is the authoritative server; this relay only routes JSON envelopes.",
+  "main": "relay_server.js",
+  "private": true,
+  "scripts": {
+    "start": "node relay_server.js",
+    "dev": "node relay_server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
